@@ -12,6 +12,6 @@ pipeline {
 	                 }}
 		stage('Deployment'){
 		   steps {
-		sh 'cp target/GRRAS.war /home/swapnil/Documents/DevOps-Software/apache-tomcat-9.0.79/webapps'
+		sh 'cp target/GRRAS.war /home/swapnil/Documents/DevOps-Software/apache-tomcat-11.0.6/webapps'
 			}}	
 }}
